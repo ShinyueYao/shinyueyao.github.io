@@ -47,7 +47,7 @@ h3 { font-size: 1rem; line-height: 1.45; margin: 0 0 .25rem; font-weight: 600; }
 .research-list { padding-left: 1.3rem; margin: .65rem 0 0; }
 .research-list li { padding-left: .15rem; margin-bottom: .4rem; }
 .news-list, .publication-list, .experience-list, .education-list { list-style: none; padding: 0; margin: 0; }
-.news-list li { display: grid; grid-template-columns: 4rem minmax(0, 1fr); gap: .75rem; margin: .45rem 0; }
+.news-list li { display: grid; grid-template-columns: 5.5rem minmax(0, 1fr); gap: .75rem; margin: .45rem 0; }
 .news-list p { margin: 0; }
 time, .experience-period, .education-period { color: var(--muted); font-variant-numeric: tabular-nums; }
 .publication { padding: .5rem 0 1.35rem; }
