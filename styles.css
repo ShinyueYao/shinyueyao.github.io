@@ -52,7 +52,7 @@ h3 { font-size: 1rem; line-height: 1.45; margin: 0 0 .25rem; font-weight: 600; }
 time, .experience-period, .education-period { color: var(--muted); font-variant-numeric: tabular-nums; }
 .publication { padding: .5rem 0 1.35rem; }
 .publication + .publication { padding-top: 1.25rem; border-top: 1px solid var(--line); }
-.publication-content { display: grid; grid-template-columns: 205px minmax(0, 1fr); gap: 1.5rem; align-items: center; }
+.publication-content { display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 1.5rem; align-items: center; }
 .publication-figure { display: block; background: #fff; padding: .35rem; }
 .publication-figure img { width: 100%; height: auto; }
 .publication-details { min-width: 0; }
