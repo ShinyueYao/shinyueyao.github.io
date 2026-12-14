@@ -39,19 +39,27 @@ def entry(title, dates, details):
     story.append(KeepTogether([table, *[p(d) for d in details], Spacer(1,5)]))
 
 story.extend([p('Xinyue Yao','name'),p('M.Phil. Student in Computer Science<br/>The Chinese University of Hong Kong, Shenzhen'),Spacer(1,6)])
-story.extend([p(link('mailto:xinyue.yao.cs@gmail.com','xinyue.yao.cs@gmail.com')+' &nbsp; | &nbsp; '+link('https://shinyueyao.github.io/','shinyueyao.github.io'),'contact'),p(link('https://scholar.google.com/citations?user=ZOf_esUAAAAJ','Google Scholar'),'contact')])
+story.append(p(' &nbsp; | &nbsp; '.join([
+    link('mailto:xinyue.yao.cs@gmail.com','xinyue.yao.cs@gmail.com'),
+    link('https://shinyueyao.github.io/','shinyueyao.github.io'),
+    link('https://scholar.google.com/citations?user=ZOf_esUAAAAJ','Google Scholar'),
+]), 'contact'))
 section('Research Interests')
-story.extend([p('<b>3D/4D Generation.</b> Generating 3D objects and scenes, with an emphasis on articulated structure and motion over time.'),Spacer(1,4),p('<b>Simulation &amp; Embodied AI.</b> Simulation environments and training data for robotic manipulation; perception, planning, and object interaction.')])
+story.extend([p('<b>3D/4D Generation.</b> Generating articulated objects and dynamic 3D scenes.'),Spacer(1,4),p('<b>Simulation &amp; Embodied AI.</b> Learning robot manipulation from video and simulated demonstrations.')])
 section('Education')
 entry('The Chinese University of Hong Kong, Shenzhen','2025 - 2027 (expected)', ['M.Phil. in Computer Science &nbsp; | &nbsp; GPA: 3.5/4.0', 'Advisor: Prof. '+link('https://scholar.google.com/citations?user=Mf9VHRcAAAAJ','Kui Jia')])
 entry('Zhejiang University','2021 - 2025', ['B.E. in Robotics Engineering &nbsp; | &nbsp; GPA: 3.69/4.0','Chu Kochen Honors College; College of Control Science and Engineering'])
 section('Publications')
 # Abstract sources are recorded in cv/README.md; publication links are omitted from the PDF.
 publications = [
-    ('ZAP: Zero-Shot Assembly Planning with Large Language Models',
+    ('DemoFoundry: Toward Scalable Photorealistic Robot Data with Coding Agents and Generative Rendering',
+     'R. Wang*, <b>X. Yao*</b>, X. Zhou*, Y. Deng, Y. Su, K. Jia &nbsp;&nbsp; <i>* Equal contribution</i>',
+     'Preprint, arXiv:2611.34671, 2026',
+     'Coding agents generate robot demonstrations in simulation. A video model renders photorealistic observations synchronized with the simulated actions and robot states.'),
+    ('ZAP: Zero-Shot Assembly Planning with Vision-Language Models',
      'L. Peng, Y. Wang, C. Lv, W. Jiang, L. Xu, J. Mei, <b>X. Yao</b>, Y. Liu',
      'European Conference on Computer Vision (ECCV), 2026',
-     'Parses multi-view images into structured part descriptions and uses VLM reasoning to plan robot-executable assembly sequences. Requires neither task-specific CAD models nor human-written manuals.'),
+     'A vision-language model infers how parts fit together from multiple views and plans a robot assembly sequence without a task-specific CAD model or assembly manual.'),
     ('PAct: Part-Decomposed Single-View Articulated Object Generation',
      'Q. Liu, <b>X. Yao</b>, S. Zhang, Y. Deng, G. Liu, Z. Liu, K. Jia',
      'ACM SIGGRAPH Asia, 2026',

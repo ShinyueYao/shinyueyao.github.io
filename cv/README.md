@@ -18,9 +18,10 @@ review before replacing the published version.
 
 ## Abstract sources
 
+- DemoFoundry: https://arxiv.org/abs/2611.34671 (equal contribution per https://robbinw.github.io/DemoFoundry-Web/)
 - PAct: https://arxiv.org/abs/2602.14965
 - GAT-Grasp: https://arxiv.org/abs/2503.06227
-- ZAP: abstract supplied directly by the author in this conversation.
+- ZAP: https://link.springer.com/chapter/10.1007/978-3-032-37464-6_8
 
 Summaries describe each paper, not an unverified individual contribution.
 GPAs were provided by the author: M.Phil. 3.5/4.0; B.E. 3.69/4.0.
